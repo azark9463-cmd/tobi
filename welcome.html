@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Add Bill</h1>
+
+    <form id="billForm">
+        <input type="text" id="customerName" placeholder="Customer Name" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="product" placeholder="Product Name" required>
+
+        <input type="number" id="quantity" placeholder="Quantity" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <input type="text" id="total" placeholder="Total" readonly>
+
+        <input type="date" id="date" required>
+        <input type="file" id="image" required>
+
+        <button type="submit">Save Bill</button>
+    </form>
+
+    <a href="table.html" class="viewBtn">View Bills</a>
+    <a href="dashboard.html" class="viewBtn">Dashboard</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
